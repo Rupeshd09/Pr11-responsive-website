@@ -1,0 +1,147 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Responsive Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: #3498db;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+        }
+
+        nav a:hover {
+            background: #2980b9;
+        }
+
+        .container {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1e8449;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Responsive Website</h1>
+        <p>Designed using HTML, CSS and JavaScript</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Welcome to My Website</h2>
+        <p>This website is responsive and interactive.</p>
+
+        <button onclick="showMessage()">Click Me</button>
+        <p id="demo"></p>
+
+        <h2>Our Features</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Responsive Design</h3>
+                <p>Works on mobile, tablet and desktop devices.</p>
+            </div>
+            <div class="card">
+                <h3>Interactive</h3>
+                <p>JavaScript adds dynamic behavior to the webpage.</p>
+            </div>
+            <div class="card">
+                <h3>Easy Deployment</h3>
+                <p>Can be published using GitHub Pages or Netlify.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 My Responsive Website</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("demo").innerHTML = "Hello! You clicked the button.";
+        }
+    </script>
+
+</body>
+</html>
